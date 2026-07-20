@@ -1,0 +1,200 @@
+text,intent,urgency
+"mera loan abhi tak approve nahi hua, application submit kiye 15 din ho gaye. urgent chahiye reply.",loan_status_delay,high
+"loan ki EMI kab se start hogi, mujhe pata karna hai please",loan_status_delay,low
+"mera card block ho gaya hai achanak se, kal se use nahi kar pa raha. please help asap",card_issue,high
+naya credit card ke liye kitna time lagta hai approve hone mein?,card_issue,low
+"mere account se EMI deduct ho gayi but app mein show nahi ho raha, paise kat gaye galat se shayad",payment_emi_issue,high
+"is mahine ki EMI date kya hai, thoda confirm karna tha",payment_emi_issue,low
+"KYC document upload kiya tha last week, ab tak verify nahi hua, account access nahi mil raha",account_kyc,medium
+"mujhe apna address update karna hai account mein, kaise karu?",account_kyc,low
+"aapke branch ka timing kya hai Saturday ko, pata karna tha",general,low
+"customer care number sahi se kaam nahi kar raha, baar baar call drop ho raha hai, bahut frustrating hai",general,medium
+"loan application 20 din se pending hai, koi update nahi mil raha, bahut pareshaan hu",loan_status_delay,high
+"personal loan ke liye eligibility criteria kya hai, batao please",loan_status_delay,low
+"mera home loan disbursement abhi tak nahi hua, builder ne payment maang li hai urgently",loan_status_delay,high
+"loan tenure change karna hai, process kya hai iska",loan_status_delay,low
+maine loan close kar diya tha last month but NOC abhi tak nahi mila,loan_status_delay,medium
+interest rate kitna hai current personal loan pe?,loan_status_delay,low
+"loan status check karna tha, application number bhej raha hu",loan_status_delay,low
+"mera loan reject kyu hua, reason samajh nahi aaya, please explain karo",loan_status_delay,medium
+foreclosure ke liye kya documents chahiye honge loan ke,loan_status_delay,low
+"salary certificate submit kiya tha loan ke liye, verify hua ya nahi pata nahi chal raha",loan_status_delay,medium
+"mera debit card kho gaya hai, turant block karna hai please",card_issue,high
+"card ka PIN generate karna hai naya, app mein option nahi mil raha",card_issue,medium
+"credit card statement mein galat charge dikh raha hai, ye kya hai samajh nahi aaya",card_issue,high
+"card renewal ke liye kya karna padega, expiry date pass aa rahi hai",card_issue,low
+"international transaction ke liye card enable karna hai, kaise hoga",card_issue,low
+"mera card swipe nahi ho raha kahi bhi, baar baar decline ho raha hai",card_issue,high
+"card ki limit badhani hai, process kya hai iska",card_issue,low
+"maine naya card apply kiya tha, abhi tak deliver nahi hua 3 hafte ho gaye",card_issue,medium
+card par annual fee charge hui hai but mujhe pata nahi tha iske baare mein,card_issue,medium
+"ATM mein card fas gaya tha, wapas nahi mila, kya karu ab",card_issue,high
+"is mahine 2 baar EMI kat gayi galti se, ek wapas chahiye turant",payment_emi_issue,high
+"EMI auto debit set karna hai account se, kaise kare",payment_emi_issue,low
+"payment fail ho gaya tha but paise account se kat gaye, refund kab milega",payment_emi_issue,high
+"EMI amount kam karna hai, restructure ho sakta hai kya",payment_emi_issue,medium
+"last EMI ka late fee laga hai, maine time pe pay kiya tha phir bhi",payment_emi_issue,medium
+"EMI schedule dekhna hai poore saal ka, kaha milega ye",payment_emi_issue,low
+payment gateway se transaction complete nahi hua but bank se paisa cut ho gaya,payment_emi_issue,high
+"prepayment karna chahta hu EMI ka, kitna discount milega",payment_emi_issue,low
+"mera standing instruction fail ho gayi is baar, balance kam tha thoda",payment_emi_issue,medium
+"EMI due date change karni hai, salary date se match nahi hoti",payment_emi_issue,low
+"KYC update ke liye kaunse documents chahiye, list bhejo please",account_kyc,low
+"mera account temporarily block ho gaya hai KYC pending ki wajah se, urgent unlock chahiye",account_kyc,high
+address change karna tha but form submit nahi ho pa raha online,account_kyc,medium
+"PAN card update karna hai account mein, branch jana padega kya",account_kyc,low
+"mera KYC expire ho gaya, dobara kaise karu bina branch gaye",account_kyc,medium
+"nominee add karna hai account mein, process kya hai",account_kyc,low
+"mera mobile number change hua hai, account mein update nahi ho pa raha",account_kyc,medium
+"video KYC ka option kaha milega app mein, dhundh nahi pa raha",account_kyc,low
+"account freeze ho gaya achanak, koi transaction nahi ho pa rahi, please jaldi help karo",account_kyc,high
+e-KYC complete karne ke baad kitna time lagta hai verify hone mein,account_kyc,low
+branch ka address chahiye tha nearest location ka,general,low
+"app baar baar crash ho raha hai login karte time, bahut irritating hai",general,medium
+"customer care se baat nahi ho pa rahi, hold pe hi rehta hu 20 minute",general,medium
+"net banking password reset karna hai, link nahi aa raha email pe",general,medium
+holidays list chahiye bank ki is saal ki,general,low
+complaint register karni thi but complaint number nahi mil raha kahi,general,medium
+app mein language change karna hai Hindi se English,general,low
+"statement download nahi ho raha PDF format mein, error aa raha baar baar",general,medium
+working hours kya hai weekend pe branch ke,general,low
+maine ek complaint ki thi last week uska status kya hai abhi tak,general,medium
+loan ka processing fee kata hai but application abhi bhi pending dikh raha hai,loan_status_delay,medium
+"mujhe loan top-up chahiye existing loan pe, kaise apply karu",loan_status_delay,low
+loan approval SMS aaya tha but account mein amount credit nahi hua abhi tak,loan_status_delay,high
+"guarantor change karna hai loan ke liye, possible hai kya ye",loan_status_delay,low
+"mera loan EMI bounce ho gayi is baar, penalty lagegi kya",loan_status_delay,medium
+business loan ke liye documents list chahiye thi,loan_status_delay,low
+"loan restructure request diya tha, koi response nahi aaya abhi tak 10 din se",loan_status_delay,medium
+"maine do baar loan apply kiya galti se, ek cancel karna hai turant",loan_status_delay,high
+"loan account number bhool gaya hu, kaise pata karu",loan_status_delay,low
+mera loan settlement ho chuka tha but CIBIL mein abhi bhi show ho raha hai due,loan_status_delay,high
+"card activation nahi ho raha, naya card aaya hai but activate nahi ho pa raha",card_issue,medium
+virtual card generate karna hai online shopping ke liye,card_issue,low
+mera card duplicate charge dikha raha hai same transaction ka do baar,card_issue,high
+"card ka CVV nahi mil raha, courier mein tha nahi shayad",card_issue,medium
+contactless payment enable karna hai card pe,card_issue,low
+"card cancel karna hai permanently, ab use nahi karna",card_issue,low
+"mera card fraud transaction dikha raha hai jo maine kiya hi nahi, please block turant",card_issue,high
+"card ke rewards points redeem kaise kare, samajh nahi aa raha",card_issue,low
+"card statement PDF password kya hota hai, nahi khul raha",card_issue,low
+card swipe machine pe declined ho gaya but balance sufficient tha account mein,card_issue,medium
+"EMI conversion karna hai purchase ko, option nahi dikh raha app mein",payment_emi_issue,low
+"double payment ho gaya ek hi bill ka, refund chahiye jaldi",payment_emi_issue,high
+"EMI calculator chahiye tha, kaha milega website pe",payment_emi_issue,low
+"NACH mandate fail ho gaya, dobara set karna hai",payment_emi_issue,medium
+maine advance EMI pay kar diya tha but system mein update nahi hua,payment_emi_issue,medium
+"payment link expire ho gaya, naya bhejo please",payment_emi_issue,low
+"mera autopay cancel ho gaya khud se, kyu hua samajh nahi aaya",payment_emi_issue,medium
+"EMI holiday chahiye is mahine, kaise apply kare",payment_emi_issue,low
+"transaction pending dikha raha hai 3 din se, na success na fail",payment_emi_issue,high
+minimum due amount kitna hai is mahine ka,payment_emi_issue,low
+"Aadhaar link karna hai account se, process bata do",account_kyc,low
+mera signature update karna hai bank records mein,account_kyc,low
+"KYC re-verification ka mail aaya hai, ignore kar sakte hai kya",account_kyc,medium
+"joint account se single account karna hai, kya process hoga",account_kyc,low
+"mera account dormant ho gaya hai, reactivate kaise kare turant",account_kyc,high
+income proof update karna hai account mein naya job ke baad,account_kyc,low
+mera FATCA declaration pending dikha raha hai app mein,account_kyc,low
+"account statement mein galat naam show ho raha hai, correction kaise kare",account_kyc,medium
+"minor account ko major mein convert karna hai, documents kya chahiye",account_kyc,low
+"mera KYC document reject hua bina reason bataye, please clarify karo",account_kyc,medium
+"app login nahi ho raha, password sahi hai phir bhi error aa raha",general,medium
+"branch mein appointment book karni thi, online system nahi mil raha",general,low
+"maine feedback diya tha app pe, koi reply nahi mila",general,low
+"SMS alerts band karne hai transaction ke, kaise kare",general,low
+mera OTP nahi aa raha hai baar baar try karne pe bhi,general,high
+relationship manager ka contact chahiye tha apne branch ka,general,low
+app update ke baad se sab kuch slow chal raha hai bahut,general,medium
+"mujhe passbook print karwani hai, kaunsi branch mein ho sakta hai",general,low
+"chatbot properly respond nahi kar raha, sahi se samajh hi nahi raha query",general,medium
+"maine ek query bheji thi email pe 5 din pehle, abhi tak reply nahi mila",general,medium
+"loan sanction letter chahiye tha, PDF kaise milega mujhe",loan_status_delay,low
+"mera loan amount kam approve hua jitna maine apply kiya tha, kyu hua ye",loan_status_delay,medium
+co-applicant ka naam change karna hai loan application mein abhi,loan_status_delay,medium
+"loan disbursement account confirm karna tha, kis account mein aayega paisa",loan_status_delay,low
+mera existing loan foreclose ho gaya but statement mein abhi bhi balance dikha raha hai,loan_status_delay,high
+education loan ke liye moratorium period kitna milta hai,loan_status_delay,low
+loan EMI auto debit fail hone ke baad kya penalty lagti hai batao,loan_status_delay,low
+"maine loan application withdraw karna hai, kaise karu ye process",loan_status_delay,medium
+"mera gold loan ka renewal date nikal gayi, ab kya karu turant batao",loan_status_delay,high
+"vehicle loan ke liye insurance mandatory hai kya, confirm karo",loan_status_delay,low
+loan disbursed hone ke baad bhi processing fee wapas nahi mila jo commit kiya tha,loan_status_delay,medium
+"mera loan application form mein galat income mention ho gaya, correction chahiye",loan_status_delay,medium
+"pre-approved loan offer aaya tha SMS pe, valid hai ya nahi confirm karo",loan_status_delay,low
+"loan tenure 5 saal se 3 saal karna hai, kitna extra EMI hoga",loan_status_delay,low
+"maine 2 mahine pehle loan liya tha, interest certificate chahiye tax ke liye",loan_status_delay,low
+"loan against property ke liye property valuation kab hogi, wait kar raha hu",loan_status_delay,medium
+"mera loan overdue dikha raha hai but maine time pe pay kiya tha, please check karo urgent",loan_status_delay,high
+"salary account se loan EMI extra kat gayi is baar, galti lagti hai system ki",loan_status_delay,high
+"mera naya card abhi tak courier nahi hua, 3 hafte ho gaye order kiye",card_issue,medium
+"card ka transaction limit per day kitna hai, badha sakte hai kya",card_issue,low
+"maine card block kar diya tha galti se, unblock karna hai wapas",card_issue,medium
+card statement mein interest charge dikh raha hai jo expect nahi tha,card_issue,medium
+"mera add-on card family member ke liye chahiye, kaise apply kare",card_issue,low
+card tap and pay kaam nahi kar raha kisi bhi machine pe,card_issue,medium
+"maine card ke against loan liya tha, EMI details chahiye",card_issue,low
+"card ka PIN 3 baar galat daala, ab locked ho gaya hai, unlock kaise kare turant",card_issue,high
+"card delivery address change karna hai, order already place ho chuka hai",card_issue,medium
+mera prepaid card recharge nahi ho raha online,card_issue,medium
+"card se ATM withdrawal fail hua but paisa kat gaya, refund chahiye",card_issue,high
+"card upgrade karna hai premium version mein, eligibility kya hai",card_issue,low
+"mera card expire ho gaya kal, naya abhi tak nahi mila courier mein",card_issue,high
+card transaction SMS alert nahi aa raha kisi bhi purchase pe,card_issue,medium
+maine card surrender kar diya tha but abhi bhi annual fee charge ho rahi hai,card_issue,medium
+"card ke through international ATM se cash nikalna hai, enable karna padega kya",card_issue,low
+"mera card lost ho gaya tha last month, replacement abhi tak nahi aaya",card_issue,high
+card ki minimum spend requirement kya hai reward ke liye,card_issue,low
+mera EMI is baar zyada kat gaya jitna decide hua tha originally,payment_emi_issue,high
+"payment history download karni hai poore saal ki, kaha se milegi",payment_emi_issue,low
+"maine cheque se payment kiya tha, clear hone mein kitna time lagega",payment_emi_issue,low
+EMI bounce hone ke baad dobara try kab hoga automatically,payment_emi_issue,medium
+mera UPI se payment stuck hai processing mein 2 ghante se,payment_emi_issue,high
+EMI amount statement mein galat show ho raha hai actual se,payment_emi_issue,medium
+"maine part payment kiya tha loan ka, EMI recalculate hui ya nahi",payment_emi_issue,low
+payment failed dikha raha hai app mein but bank statement mein successful hai,payment_emi_issue,high
+EMI ka late payment charge waive off ho sakta hai kya ek baar ke liye,payment_emi_issue,low
+"mera wallet se payment nahi ho pa raha, balance hone ke bawajood",payment_emi_issue,medium
+EMI due reminder SMS nahi aa raha mujhe is baar se,payment_emi_issue,low
+"maine advance mein 3 mahine ki EMI pay kar di, confirm karo receive hui ya nahi",payment_emi_issue,medium
+payment gateway timeout ho gaya baar baar checkout karte time,payment_emi_issue,medium
+EMI conversion cancel karna hai jo maine galti se enable kar diya tha,payment_emi_issue,medium
+mera security deposit refund abhi tak nahi mila account close kiye 1 mahina ho gaya,payment_emi_issue,high
+"standing instruction amount change karna hai, kam karna hai monthly",payment_emi_issue,low
+"payment receipt chahiye thi last transaction ki, email pe nahi mili",payment_emi_issue,low
+"mera EMI 2 din late ho gaya bank holiday ki wajah se, penalty lagegi kya",payment_emi_issue,low
+"KYC form mein occupation change karna hai, naya proof chahiye kya",account_kyc,low
+mera account inactive ho gaya 6 mahine se transaction na hone ki wajah se,account_kyc,medium
+maine PAN update kiya tha but abhi bhi old wala hi show ho raha hai,account_kyc,medium
+"video KYC mein baar baar fail ho raha hu, lighting issue bata raha hai",account_kyc,medium
+"mera account details doosre branch mein transfer karne hai, process kya hai",account_kyc,low
+"nomination form submit karna bhool gaya tha, ab kaise add karu",account_kyc,low
+"mera KYC status pending dikha raha hai 1 mahine se, koi update nahi",account_kyc,medium
+"address proof mein purana address hai, naya update karna hai turant kyunki loan ke liye chahiye",account_kyc,high
+"account mein do baar KYC document upload ho gaya galti se, ek remove karo",account_kyc,low
+mera senior citizen status update nahi hua account mein age ke hisab se,account_kyc,low
+"digital signature certificate expire ho gaya, renew kaise kare",account_kyc,low
+"mera account temporarily suspend hua compliance check ki wajah se, kab tak activate hoga",account_kyc,high
+"KYC ke liye branch visit ki date book karni thi, slot nahi mil raha",account_kyc,low
+"maine occupation details galat fill ki thi form mein, correction possible hai",account_kyc,low
+mera mobile number aur email dono change karne hai ek sath,account_kyc,low
+"KYC verification call aaya tha but mujhe miss ho gaya, dobara kab try karenge",account_kyc,low
+account reactivation ke liye kitne documents chahiye honge,account_kyc,low
+"mera KYC risk category high show ho raha hai bina reason ke, samajh nahi aa raha",account_kyc,medium
+app ka naya version install karne ke baad login screen hi crash ho raha hai,general,high
+branch ka phone number nahi mil raha website pe kahi bhi,general,low
+"maine complaint file ki thi 2 hafte pehle, resolution abhi tak nahi mila",general,medium
+passbook update karwani hai purani entries ke liye,general,low
+mera profile picture change nahi ho raha app mein,general,low
+customer care ne call disconnect kar diya beech mein hi baat karte hue,general,medium
+"branch relocate hui hai kya, purane address pe nahi mila",general,low
+mera feedback form submit nahi ho raha error dikha raha hai baar baar,general,low
+maine service request diya tha uska tracking number chahiye tha,general,low
+"app biometric login enable nahi ho raha, option hi nahi dikh raha",general,low
+mujhe branch manager se baat karni hai kisi complaint ke baare mein,general,medium
+"working staff bahut rude tha branch mein, complaint karni hai",general,medium
+"app notification bar mein kuch nahi dikh raha, sab miss ho raha hai",general,low
+"maine do din pehle callback request kiya tha, abhi tak call nahi aaya",general,medium
+"mera locker access chahiye, appointment kaise book kare",general,low
+"website down chal raha hai kal se, kab tak fix hoga pata hai kisi ko",general,medium
+"mera relationship manager transfer ho gaya hai, naya kaun hai batao",general,low
