@@ -1,0 +1,9 @@
+.venv
+.python-version
+main.py
+pyproject.toml
+README.md
+EDA/models/
+data/data.csv
+data/Synthetic.ipynb
+EDA/complaints.txt
