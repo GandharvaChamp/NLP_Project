@@ -7,3 +7,8 @@ EDA/models/
 data/data.csv
 data/Synthetic.ipynb
 EDA/complaints.txt
+EDA/__pycache__
+__pycache__
+test.py
+documentation.md
+frontend/node_modules

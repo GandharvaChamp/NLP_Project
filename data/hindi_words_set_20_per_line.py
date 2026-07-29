@@ -10,3 +10,10 @@ hindi_words = {
     "properly", "purana", "purane", "purani", "raha", "rahi", "re", "rehta", "saal", "sab", "sahi", "sakta", "sakte", "samajh", "sath", "se", "shayad", "tak", "tha", "thi",
     "thoda", "turant", "uska", "wajah", "wala", "wapas", "ya", "ye", "zyada"
 }
+import json
+
+# Save Hindi words to JSON
+with open("hindi_words.json", "w", encoding="utf-8") as f:
+    json.dump(list(hindi_words), f, ensure_ascii=False, indent=2)
+
+print("Hindi words saved to hindi_words.json")
