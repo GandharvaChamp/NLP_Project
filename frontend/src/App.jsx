@@ -195,7 +195,7 @@ export default function App() {
                   <span className="metrics-label">Predicted Intent</span>
                   <ConfidenceBar
                     confidence={result.intent.confidence}
-                    margin={result.intent.margin}
+                    // margin={result.intent.margin}
                     predicted={result.intent.predicted}
                     type="intent"
                   />
@@ -318,10 +318,6 @@ function ConfidenceBar({ confidence, margin, predicted, type }) {
     <div className="bar-container">
       <div className="bar-labels">
         <span className="predicted-name">{formatName(predicted)}</span>
-        <span className="percentage-value">{pct}% confidence</span>
-      </div>
-      <div className="bar-track">
-        <div className="bar-fill" style={{ width: `${pct}%`, backgroundColor: fillColor }} />
       </div>
       {margin !== undefined && (
         <span className="bar-secondary-info">Confidence Margin: {margin.toFixed(2)}</span>
